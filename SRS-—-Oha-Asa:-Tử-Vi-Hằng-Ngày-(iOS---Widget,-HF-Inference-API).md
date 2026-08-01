@@ -1,4 +1,3 @@
-# SRS — Oha Asa: Tử Vi Hằng Ngày (iOS + Widget, HF Inference API)
 
 | | |
 |---|---|
